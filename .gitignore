@@ -1,0 +1,15 @@
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild*/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+*.csproj
+*.sln
+*.slnx
+*.pidb
+.vs/
+.vscode/
+# synthesized by Assets/Editor/SynthBake.cs, rebuilt automatically before a build
+/Assets/Resources/Audio/
+/Assets/Resources/Audio.meta
